@@ -85,3 +85,5 @@ duckduckgo-search
 ddgs
 # NEW: Added package for LangChain MCP adapter support
 langchain-mcp-adapters
+# NEW: Added package for FAISS vector storage
+faiss-cpu
